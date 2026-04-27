@@ -1,0 +1,21 @@
+# Ignore dataset CSVs
+Email1.csv
+Email2.csv
+
+# If CSVs are inside dataset_QC folder
+dataset_QC/Email1.csv
+dataset_QC/Email2.csv
+
+# Python / Jupyter artifacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Output folders
+failed_for_review/
+
+# VSCode
+.vscode/
+
+# Jupyter notebooks to ignore
+QC_Typhoon2.ipynb
